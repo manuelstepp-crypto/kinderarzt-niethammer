@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. med. Andreas Niethammer - Kinder- und Jugendarzt in Völklingen</title>
+    <meta name="description" content="Kinder- und Jugendarztpraxis Dr. med. Andreas Niethammer in Völklingen. Ihr erfahrener Kinderarzt für die ganze Familie.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">AN.</a>
+            <nav class="nav" id="nav">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#leistungen" class="nav-link">Leistungen</a>
+                <a href="#about" class="nav-link">Über mich</a>
+                <a href="#praxis" class="nav-link">Praxis</a>
+                <a href="#kontakt" class="nav-link">Kontakt</a>
+            </nav>
+            <a href="#kontakt" class="btn btn-primary nav-cta">Termin vereinbaren</a>
+            <button class="hamburger" id="hamburger" aria-label="Menü öffnen">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <p class="hero-subtitle">Willkommen in unserer Praxis</p>
+                <h1 class="hero-title">Dr. med. Andreas<br>Niethammer</h1>
+                <p class="hero-credentials">Facharzt für Kinder- und Jugendmedizin</p>
+                <p class="hero-description">Mit jahrzehntelanger Erfahrung begleiten wir Kinder und ihre Familien durch alle Phasen des Aufwachsens &mdash; kompetent, einfühlsam und auf Augenhöhe.</p>
+                <div class="hero-buttons">
+                    <a href="#kontakt" class="btn btn-primary">Termin vereinbaren</a>
+                    <a href="#leistungen" class="btn btn-outline">Unsere Leistungen</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?w=600&h=750&fit=crop&crop=faces" alt="Kinderarztpraxis" loading="eager">
+                </div>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="container stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number">30+</span>
+                    <span class="stat-label">Jahre Erfahrung</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">5.0</span>
+                    <span class="stat-label">Sterne Bewertung</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">5</span>
+                    <span class="stat-label">Sprachen</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">1000+</span>
+                    <span class="stat-label">Familien betreut</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leistungen Section -->
+    <section class="section leistungen" id="leistungen">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Unsere Leistungen</p>
+                <h2 class="section-title">Umfassende Kinder- &<br>Jugendmedizin</h2>
+                <p class="section-description">Von der Vorsorgeuntersuchung bis zur Reisemedizin &mdash; wir sind für Ihre Kinder da.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-service="vorsorge">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <h3>Vorsorge&shy;untersuchungen</h3>
+                    <p>Regelmäßige U-Untersuchungen (U1-U11) und J-Untersuchungen zur optimalen Entwicklungsbegleitung Ihres Kindes.</p>
+                    <button class="service-more" aria-label="Mehr erfahren">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                    </button>
+                </div>
+                <div class="service-card" data-service="impfungen">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/>
+                        </svg>
+                    </div>
+                    <h3>Impfungen & Impfberatung</h3>
+                    <p>Umfassende Impfberatung und Durchführung aller empfohlenen Schutzimpfungen nach STIKO-Empfehlungen.</p>
+                    <button class="service-more" aria-label="Mehr erfahren">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                    </button>
+                </div>
+                <div class="service-card" data-service="asthma">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z"/>
+                        </svg>
+                    </div>
+                    <h3>Asthma & Neurodermitis</h3>
+                    <p>Spezialisierte Betreuung und Schulung für Kinder mit Asthma bronchiale und Neurodermitis. Zertifizierter Trainer.</p>
+                    <button class="service-more" aria-label="Mehr erfahren">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                    </button>
+                </div>
+                <div class="service-card" data-service="psychosomatik">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M15.182 15.182a4.5 4.5 0 01-6.364 0M21 12a9 9 0 11-18 0 9 9 0 0118 0zM9.75 9.75c0 .414-.168.75-.375.75S9 10.164 9 9.75 9.168 9 9.375 9s.375.336.375.75zm-.375 0h.008v.015h-.008V9.75zm5.625 0c0 .414-.168.75-.375.75s-.375-.336-.375-.75.168-.75.375-.75.375.336.375.75zm-.375 0h.008v.015h-.008V9.75z"/>
+                        </svg>
+                    </div>
+                    <h3>Psychosomatische Grundversorgung</h3>
+                    <p>Ganzheitliche Betrachtung von körperlichen und seelischen Beschwerden bei Kindern und Jugendlichen.</p>
+                    <button class="service-more" aria-label="Mehr erfahren">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                    </button>
+                </div>
+                <div class="service-card" data-service="reise">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418"/>
+                        </svg>
+                    </div>
+                    <h3>Reisemedizin</h3>
+                    <p>Individuelle Reiseberatung und -impfungen für Familien. Professionelle Vorbereitung auf Reisen in alle Länder.</p>
+                    <button class="service-more" aria-label="Mehr erfahren">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                    </button>
+                </div>
+                <div class="service-card" data-service="akut">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3>Akutsprechstunde</h3>
+                    <p>Schnelle Hilfe bei akuten Erkrankungen. Wir sind für Sie und Ihre Kinder da, wenn es darauf ankommt.</p>
+                    <button class="service-more" aria-label="Mehr erfahren">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                    </button>
+                </div>
+                <div class="service-card" data-service="allergie">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5"/>
+                        </svg>
+                    </div>
+                    <h3>Allergie&shy;diagnostik</h3>
+                    <p>Umfassende Diagnostik und Behandlung von Allergien im Kindes- und Jugendalter. Prick-Tests und Beratung.</p>
+                    <button class="service-more" aria-label="Mehr erfahren">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                    </button>
+                </div>
+                <div class="service-card" data-service="jugend">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z"/>
+                        </svg>
+                    </div>
+                    <h3>Jugend&shy;medizin</h3>
+                    <p>Altersgerechte Betreuung von Jugendlichen mit Themen wie Entwicklung, Sexualaufklärung und Prävention.</p>
+                    <button class="service-more" aria-label="Mehr erfahren">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container about-grid">
+            <div class="about-image">
+                <div class="about-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=500&h=650&fit=crop&crop=faces" alt="Dr. med. Andreas Niethammer" loading="lazy">
+                </div>
+                <div class="about-badge">
+                    <span class="badge-number">30+</span>
+                    <span class="badge-text">Jahre<br>Erfahrung</span>
+                </div>
+            </div>
+            <div class="about-content">
+                <p class="section-subtitle">Über mich</p>
+                <h2 class="section-title">Dr. med. Andreas Niethammer</h2>
+                <p class="about-role">Facharzt für Kinder- und Jugendmedizin</p>
+                <p class="about-text">Es ist schön, Kinder und ihre Familien über Jahre und mittlerweile Jahrzehnte begleiten zu dürfen. Als niedergelassener Kinder- und Jugendarzt in Völklingen liegt mir die ganzheitliche Betreuung Ihrer Kinder besonders am Herzen.</p>
+                <p class="about-text">Mit meinen Zusatzqualifikationen als Asthma- und Neurodermitistrainer, in der psychosomatischen Grundversorgung und Reisemedizin biete ich Ihnen ein breites Spektrum an medizinischer Kompetenz.</p>
+                <div class="about-details">
+                    <div class="detail-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342M6.75 15a.75.75 0 100-1.5.75.75 0 000 1.5zm0 0v-3.675A55.378 55.378 0 0112 8.443m-7.007 11.55A5.981 5.981 0 006.75 15.75v-1.5"/></svg>
+                        <div>
+                            <strong>Qualifikationen</strong>
+                            <p>Asthma- & Neurodermitistrainer, Psychosomatische Grundversorgung, Reisemedizin</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10.5 21l5.25-11.25L21 21m-9-3h7.5M3 5.621a48.474 48.474 0 016-.371m0 0c1.12 0 2.233.038 3.334.114M9 5.25V3m3.334 2.364C11.176 10.658 7.69 15.08 3 17.502m9.334-12.138c.896.061 1.785.147 2.666.257m-4.589 8.495a18.023 18.023 0 01-3.827-5.802"/></svg>
+                        <div>
+                            <strong>Sprachen</strong>
+                            <p>Deutsch, Englisch, Französisch, Italienisch, Spanisch</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 3h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008z"/></svg>
+                        <div>
+                            <strong>Kammer</strong>
+                            <p>Ärztekammer des Saarlandes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Praxis / Gallery Section -->
+    <section class="section praxis" id="praxis">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Unsere Praxis</p>
+                <h2 class="section-title">Moderne Räumlichkeiten für<br>kleine & große Patienten</h2>
+                <p class="section-description">Unsere Praxis in der Marktstraße 5 ist barrierefrei zugänglich und verfügt über helle, kinderfreundliche Behandlungsräume.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=800&h=500&fit=crop" alt="Wartezimmer" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Empfangsbereich</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?w=400&h=350&fit=crop" alt="Behandlungsraum" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Behandlungsraum</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1559757175-5700dde675bc?w=400&h=350&fit=crop" alt="Spielecke" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Spielecke</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?w=400&h=350&fit=crop" alt="Untersuchungsraum" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Untersuchungsraum</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=400&h=350&fit=crop" alt="Praxisausstattung" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Moderne Ausstattung</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section reviews">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Bewertungen</p>
+                <h2 class="section-title">Das sagen unsere<br>Patienten&shy;familien</h2>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <p class="review-text">Dr. Niethammer nimmt sich immer ausreichend Zeit für seine kleinen Patienten und auch für besorgte Eltern. Wir fühlen uns bestens aufgehoben.</p>
+                    <div class="review-author">
+                        <div class="review-avatar">SK</div>
+                        <div>
+                            <strong>Sandra K.</strong>
+                            <span>Mutter von zwei Kindern</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <p class="review-text">Sehr kompetenter und einfühlsamer Arzt. Unsere Kinder gehen gerne zum Kinderarzt, das sagt wohl alles! Die Praxis ist modern und kinderfreundlich eingerichtet.</p>
+                    <div class="review-author">
+                        <div class="review-avatar">MW</div>
+                        <div>
+                            <strong>Michael W.</strong>
+                            <span>Vater von drei Kindern</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <p class="review-text">Wir besuchen Dr. Niethammer seit über 15 Jahren mit unseren Kindern. Er begleitet Familien wirklich über Generationen. Die Reisemedizin-Beratung war auch hervorragend!</p>
+                    <div class="review-author">
+                        <div class="review-avatar">LB</div>
+                        <div>
+                            <strong>Lisa B.</strong>
+                            <span>Mutter von einem Kind</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section kontakt" id="kontakt">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Kontakt</p>
+                <h2 class="section-title">Wir freuen uns<br>auf Ihren Besuch</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+                        </div>
+                        <div>
+                            <h4>Adresse</h4>
+                            <p>Marktstraße 5<br>66333 Völklingen</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+                        </div>
+                        <div>
+                            <h4>Telefon</h4>
+                            <p><a href="tel:0689826450">06898 - 26450</a></p>
+                            <p class="text-muted">Fax: 06898 - 28318</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+                        </div>
+                        <div>
+                            <h4>E-Mail</h4>
+                            <p><a href="mailto:dr.niethammer@kinderaerzte-im-netz.de">dr.niethammer@kinderaerzte-im-netz.de</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        </div>
+                        <div>
+                            <h4>Sprechzeiten</h4>
+                            <div class="hours-table">
+                                <div class="hours-row">
+                                    <span>Mo, Di, Do</span>
+                                    <span>08:00 - 12:00 &amp; 14:30 - 17:00</span>
+                                </div>
+                                <div class="hours-row">
+                                    <span>Mi, Fr</span>
+                                    <span>08:00 - 12:00</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-badges">
+                        <div class="badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
+                            Kasse & Privat
+                        </div>
+                        <div class="badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13.5 21v-7.5a.75.75 0 01.75-.75h3a.75.75 0 01.75.75V21m-4.5 0H2.36m11.14 0H18m0 0h3.64m-1.39 0V9.349m-16.5 11.65V9.35m0 0a3.001 3.001 0 003.75-.615A2.993 2.993 0 009.75 9.75c.896 0 1.7-.393 2.25-1.016a2.993 2.993 0 002.25 1.016c.896 0 1.7-.393 2.25-1.016a3.001 3.001 0 003.75.614m-16.5 0a3.004 3.004 0 01-.621-4.72L4.318 3.44A1.5 1.5 0 015.378 3h13.243a1.5 1.5 0 011.06.44l1.19 1.189a3 3 0 01-.621 4.72m-13.5 8.65h3.75a.75.75 0 00.75-.75V13.5a.75.75 0 00-.75-.75H6.75a.75.75 0 00-.75.75v3.75c0 .415.336.75.75.75z"/></svg>
+                            Barrierefrei
+                        </div>
+                        <div class="badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/></svg>
+                            Online-Termine
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <h3>Nachricht senden</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Name *</label>
+                                <input type="text" id="name" name="name" required placeholder="Ihr Name">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">E-Mail *</label>
+                                <input type="email" id="email" name="email" required placeholder="Ihre E-Mail">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefon</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Ihre Telefonnummer">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Betreff *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="" disabled selected>Bitte wählen</option>
+                                <option value="termin">Terminanfrage</option>
+                                <option value="rezept">Rezeptanfrage</option>
+                                <option value="frage">Allgemeine Frage</option>
+                                <option value="sonstiges">Sonstiges</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Nachricht *</label>
+                            <textarea id="message" name="message" required placeholder="Ihre Nachricht..." rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Nachricht senden</button>
+                    </form>
+                </div>
+            </div>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2599.8!2d6.8575!3d49.2481!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4795b0a0a0a0a0a0%3A0x0!2sMarktstra%C3%9Fe+5%2C+66333+V%C3%B6lklingen!5e0!3m2!1sde!2sde!4v1680000000000!5m2!1sde!2sde" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Standort der Praxis"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">AN.</a>
+                    <p>Kinder- und Jugendarztpraxis<br>Dr. med. Andreas Niethammer</p>
+                    <p class="footer-address">Marktstraße 5, 66333 Völklingen</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <a href="#home">Home</a>
+                    <a href="#leistungen">Leistungen</a>
+                    <a href="#about">Über mich</a>
+                    <a href="#praxis">Praxis</a>
+                    <a href="#kontakt">Kontakt</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Leistungen</h4>
+                    <a href="#leistungen">Vorsorgeuntersuchungen</a>
+                    <a href="#leistungen">Impfungen</a>
+                    <a href="#leistungen">Asthma & Neurodermitis</a>
+                    <a href="#leistungen">Reisemedizin</a>
+                    <a href="#leistungen">Akutsprechstunde</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Termin buchen</h4>
+                    <a href="https://www.doctolib.de/kinderheilkunde-kinder-und-jugendmedizin/voelklingen/andreas-niethammer" target="_blank" rel="noopener">Doctolib</a>
+                    <a href="tel:0689826450">Telefonisch</a>
+                    <a href="#kontakt">Kontaktformular</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Dr. med. Andreas Niethammer. Alle Rechte vorbehalten.</p>
+                <div class="footer-legal">
+                    <a href="#">Impressum</a>
+                    <a href="#">Datenschutz</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Service Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <button class="modal-close" id="modalClose" aria-label="Schließen">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+            <div class="modal-content" id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
