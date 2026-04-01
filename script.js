@@ -13,19 +13,36 @@ window.addEventListener('scroll', () => {
 const hamburger = document.getElementById('hamburger');
 const nav = document.getElementById('nav');
 
+const navOverlay = document.getElementById('navOverlay');
+
+function openMobileNav() {
+    hamburger.classList.add('active');
+    nav.classList.add('open');
+    navOverlay.classList.add('active');
+    document.body.style.overflow = 'hidden';
+}
+
+function closeMobileNav() {
+    hamburger.classList.remove('active');
+    nav.classList.remove('open');
+    navOverlay.classList.remove('active');
+    document.body.style.overflow = '';
+}
+
 hamburger.addEventListener('click', () => {
-    hamburger.classList.toggle('active');
-    nav.classList.toggle('open');
-    document.body.style.overflow = nav.classList.contains('open') ? 'hidden' : '';
+    if (nav.classList.contains('open')) {
+        closeMobileNav();
+    } else {
+        openMobileNav();
+    }
 });
+
+// Close mobile nav on overlay click
+navOverlay.addEventListener('click', closeMobileNav);
 
 // Close mobile nav on link click
 nav.querySelectorAll('.nav-link').forEach(link => {
-    link.addEventListener('click', () => {
-        hamburger.classList.remove('active');
-        nav.classList.remove('open');
-        document.body.style.overflow = '';
-    });
+    link.addEventListener('click', closeMobileNav);
 });
 
 // ========================================
@@ -218,3 +235,18 @@ function animateCounters() {
 }
 
 animateCounters();
+
+// ========================================
+// Mobile sticky CTA bar
+// ========================================
+const mobileCta = document.getElementById('mobileCta');
+
+if (mobileCta) {
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 600) {
+            mobileCta.classList.add('visible');
+        } else {
+            mobileCta.classList.remove('visible');
+        }
+    });
+}
